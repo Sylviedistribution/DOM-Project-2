@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+}
+
+#color-box {
+    border-radius: 10px;
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    margin: 10px 0;
+    animation: grow-up 1.5s linear 0s 1 forwards;
+}
+
+@keyframes grow-up {
+    0% {
+        transform: rotate(-90deg);
+        width: 100px;
+        height: 100px;
+    }
+
+    100% {
+        transform: rotate(0);
+        width: 400px;
+        height: 400px;
+    }
+}
+
+
+#change-color-btn {
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
